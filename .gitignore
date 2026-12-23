@@ -1,0 +1,8 @@
+_brain/
+.claude/
+refs*/
+*.md
+*.mov
+*.zip
+*.ogg
+.env*

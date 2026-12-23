@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://contatoeltonmiranda-code.github.io/hugo-tiburtino-preview/sitemap.xml
