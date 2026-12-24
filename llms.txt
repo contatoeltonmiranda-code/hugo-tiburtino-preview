@@ -19,7 +19,7 @@ Números da minha atuação como consultor. Não são promessa de resultado nem 
 
 ## Página
 
-- [Consórcio de Carro, Caminhão e Imóvel | Hugo Tiburtino](https://contatoeltonmiranda-code.github.io/hugo-tiburtino-preview/): página única com apresentação, números, prazos para veículos, caminhões e imóveis, atendimento, funcionamento do consórcio, comparativo e perguntas frequentes.
+- [Consórcio de Carro, Caminhão e Imóvel | Hugo Tiburtino](https://contatoeltonmiranda-code.github.io/hugo-consorcio-previa-k7m2/): página única com apresentação, números, prazos para veículos, caminhões e imóveis, atendimento, funcionamento do consórcio, comparativo e perguntas frequentes.
 
 ## Serviços
 
